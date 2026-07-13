@@ -71,3 +71,4 @@ export default defineConfig([
   },
 ])
 ```
+Atualização para publicação na Vercel.
